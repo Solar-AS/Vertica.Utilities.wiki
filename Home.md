@@ -5,7 +5,12 @@ Material of the three short sessions on the most interesting stuff that _Vertica
   * [String Extensions](string_extensions)
   * [Object Extensions](object_extensions)
 * [Collections](collections)
-* [Helpers](helpers)
+* Helpers
+  * [Time](time)
+  * [QueryStrings](qs)
+  * [CompactGuid](compactguid)
+  * [Guard](guard)
+  * [Eventing](eventing)
 * [Value Types](value_types)
 * [Equality](equality)
 
